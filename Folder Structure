@@ -1,0 +1,16 @@
+web3-onchain-portfolio/
+│
+├── README.md
+├── activity/
+│   ├── base.md
+│   ├── arbitrum.md
+│   ├── zksync.md
+│   └── layerzero.md
+│
+├── projects/
+│   ├── defi.md
+│   ├── nft.md
+│   └── testnets.md
+│
+└── reports/
+    └── feedback.md
